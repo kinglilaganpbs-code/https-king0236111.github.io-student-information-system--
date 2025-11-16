@@ -1,0 +1,77 @@
+==========================================
+STUDENT INFORMATION SYSTEM - INSTALLATION
+==========================================
+
+QUICK START GUIDE
+=================
+
+1. DATABASE SETUP
+   - Create a MySQL database
+   - Import database/schema.sql using phpMyAdmin or MySQL command line
+   - Update config/database.php with your database credentials
+
+2. CONFIGURATION
+   - Edit config/database.php:
+     * DB_HOST: Your database host (usually 'localhost' for local, or provided host for hosting)
+     * DB_USER: Your database username
+     * DB_PASS: Your database password
+     * DB_NAME: Your database name
+
+3. FILE PERMISSIONS
+   - Ensure web server can read all files
+   - Session directory should be writable (usually handled automatically)
+
+4. ACCESS
+   - Open your browser: http://your-domain/login.php
+   - Default Login:
+     Username: admin
+     Password: admin123
+
+5. SECURITY
+   - Change default password after first login
+   - Delete setup_password.php if you created it
+   - Keep .htaccess file for security
+
+DEPLOYMENT TO INFINITY FREE
+============================
+
+1. Sign up at infinityfree.net
+2. Create a website
+3. Create MySQL database (note credentials)
+4. Upload all files to htdocs folder
+5. Update config/database.php with Infinity Free database credentials
+6. Import database/schema.sql via phpMyAdmin
+7. Access your site and login
+
+See DEPLOYMENT.md for detailed instructions.
+
+SUPPORTED FEATURES
+==================
+
+✓ Secure Login/Logout
+✓ Dashboard with Statistics
+✓ Department Management (Add, View, Edit, Delete, List)
+✓ Course Management (Add, View, Edit, Delete, List)
+✓ Student Management (Add, View, Edit, Delete, List, Update Status)
+✓ Academic History Management (Add, Edit, Delete, List)
+
+TROUBLESHOOTING
+===============
+
+Database Connection Error:
+- Check database credentials in config/database.php
+- Verify database exists
+- Check database host is correct
+
+Login Not Working:
+- Verify database is imported correctly
+- Check if admin user exists in users table
+- Try default credentials: admin/admin123
+
+404 Errors:
+- Check .htaccess file is present
+- Verify mod_rewrite is enabled
+- Check file paths
+
+For more help, see README.md
+
